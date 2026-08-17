@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block title %}
+AI Travel Planner
+{% endblock %}
+
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            SMART TRAVEL PLANNING
+        </p>
+
+        <h1>
+            Plan Your Perfect Trip
+        </h1>
+
+        <p class="hero-description">
+            Tell us where you want to go, your budget,
+            travel style and interests. We'll create
+            a personalized travel itinerary for you.
+        </p>
+
+        <a href="{{ url_for('planner') }}"
+           class="primary-button">
+
+            Plan My Trip
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="features">
+
+    <div class="feature-card">
+
+        <div class="feature-icon">
+            📍
+        </div>
+
+        <h3>
+            Choose Your Destination
+        </h3>
+
+        <p>
+            Select a destination and tell us
+            how long you want to stay.
+        </p>
+
+    </div>
+
+
+    <div class="feature-card">
+
+        <div class="feature-icon">
+            💰
+        </div>
+
+        <h3>
+            Set Your Budget
+        </h3>
+
+        <p>
+            Tell us your budget so your trip
+            stays financially realistic.
+        </p>
+
+    </div>
+
+
+    <div class="feature-card">
+
+        <div class="feature-icon">
+            🧭
+        </div>
+
+        <h3>
+            Get Your Itinerary
+        </h3>
+
+        <p>
+            Receive a day-by-day travel plan
+            based on your preferences.
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}

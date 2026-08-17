@@ -1,0 +1,1929 @@
+[
+    {
+        "name": "Hyderabad",
+        "description": "A historic city known for Charminar, Golconda Fort, food and rich culture.",
+        "accommodation_per_room": 2000,
+        "food_per_person": 700,
+        "transport_per_day": 1000,
+        "activities": [
+            {
+                "name": "Explore Golconda Fort",
+                "category": "History",
+                "description": "Explore the historic fort complex and its impressive architecture.",
+                "cost": 200,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Golconda",
+                "latitude": 17.3833,
+                "longitude": 78.4011
+            },
+            {
+                "name": "Visit Qutb Shahi Tombs",
+                "category": "History",
+                "description": "Explore the royal tombs and surrounding gardens.",
+                "cost": 100,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Golconda",
+                "latitude": 17.3956,
+                "longitude": 78.3958
+            },
+            {
+                "name": "Visit Charminar",
+                "category": "History",
+                "description": "Visit Hyderabad's most iconic historical monument.",
+                "cost": 100,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Old Hyderabad",
+                "latitude": 17.3616,
+                "longitude": 78.4747
+            },
+            {
+                "name": "Explore Laad Bazaar",
+                "category": "Shopping",
+                "description": "Explore traditional shops and local handicrafts near Charminar.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Old Hyderabad",
+                "latitude": 17.3619,
+                "longitude": 78.4740
+            },
+            {
+                "name": "Explore Chowmahalla Palace",
+                "category": "History",
+                "description": "Explore the former royal palace complex.",
+                "cost": 200,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Old Hyderabad",
+                "latitude": 17.3578,
+                "longitude": 78.4717
+            },
+            {
+                "name": "Visit Salar Jung Museum",
+                "category": "History",
+                "description": "Explore one of India's major museums.",
+                "cost": 150,
+                "duration": 3,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Nampally",
+                "latitude": 17.3714,
+                "longitude": 78.4804
+            },
+            {
+                "name": "Explore Hussain Sagar Lake",
+                "category": "Nature",
+                "description": "Relax around the lake and enjoy the surrounding city views.",
+                "cost": 200,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Hussain Sagar",
+                "latitude": 17.4239,
+                "longitude": 78.4738
+            },
+            {
+                "name": "Try Hyderabadi Biryani",
+                "category": "Food",
+                "description": "Experience authentic Hyderabadi cuisine.",
+                "cost": 400,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Old Hyderabad",
+                "latitude": 17.3616,
+                "longitude": 78.4747
+            }
+        ]
+    },
+
+    {
+        "name": "Goa",
+        "description": "A coastal destination known for beaches, heritage, food and water activities.",
+        "accommodation_per_room": 2500,
+        "food_per_person": 900,
+        "transport_per_day": 1200,
+        "activities": [
+            {
+                "name": "Relax at Baga Beach",
+                "category": "Beaches",
+                "description": "Spend time relaxing at one of Goa's popular beaches.",
+                "cost": 200,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "North Goa",
+                "latitude": 15.5557,
+                "longitude": 73.7517
+            },
+            {
+                "name": "Visit Fort Aguada",
+                "category": "History",
+                "description": "Explore the historic Portuguese fort overlooking the sea.",
+                "cost": 100,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "North Goa",
+                "latitude": 15.4920,
+                "longitude": 73.7730
+            },
+            {
+                "name": "Explore Anjuna",
+                "category": "Beaches",
+                "description": "Explore Anjuna and its famous coastline.",
+                "cost": 300,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "North Goa",
+                "latitude": 15.5730,
+                "longitude": 73.7400
+            },
+            {
+                "name": "Explore Panjim",
+                "category": "Culture",
+                "description": "Explore the capital city's streets and Portuguese heritage.",
+                "cost": 300,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Panjim",
+                "latitude": 15.4909,
+                "longitude": 73.8278
+            },
+            {
+                "name": "Explore Old Goa",
+                "category": "History",
+                "description": "Explore Goa's historic churches and heritage sites.",
+                "cost": 100,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Old Goa",
+                "latitude": 15.5009,
+                "longitude": 73.9118
+            },
+            {
+                "name": "Visit Basilica of Bom Jesus",
+                "category": "History",
+                "description": "Visit the famous historic basilica.",
+                "cost": 100,
+                "duration": 1.5,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Old Goa",
+                "latitude": 15.5009,
+                "longitude": 73.9118
+            },
+            {
+                "name": "Try Water Sports",
+                "category": "Adventure",
+                "description": "Enjoy popular water-based adventure activities.",
+                "cost": 1200,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "North Goa",
+                "latitude": 15.5557,
+                "longitude": 73.7517
+            },
+            {
+                "name": "Watch the Sunset",
+                "category": "Nature",
+                "description": "Enjoy a relaxing sunset by the Arabian Sea.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "North Goa",
+                "latitude": 15.5730,
+                "longitude": 73.7400
+            }
+        ]
+    },
+
+    {
+        "name": "Manali",
+        "description": "A mountain destination known for scenic landscapes, adventure activities and Himalayan views.",
+        "accommodation_per_room": 2200,
+        "food_per_person": 700,
+        "transport_per_day": 1000,
+        "activities": [
+            {
+                "name": "Visit Solang Valley",
+                "category": "Adventure",
+                "description": "Enjoy mountain scenery and adventure activities.",
+                "cost": 800,
+                "duration": 4,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Solang",
+                "latitude": 32.3167,
+                "longitude": 77.1550
+            },
+            {
+                "name": "Visit Hadimba Temple",
+                "category": "History",
+                "description": "Visit the historic wooden temple.",
+                "cost": 100,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Old Manali",
+                "latitude": 32.2432,
+                "longitude": 77.1892
+            },
+            {
+                "name": "Explore Old Manali",
+                "category": "Culture",
+                "description": "Walk through scenic streets, cafes and local shops.",
+                "cost": 200,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Old Manali",
+                "latitude": 32.2460,
+                "longitude": 77.1850
+            },
+            {
+                "name": "Visit Vashisht Hot Springs",
+                "category": "Nature",
+                "description": "Relax at the natural hot springs.",
+                "cost": 100,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Vashisht",
+                "latitude": 32.2630,
+                "longitude": 77.1860
+            },
+            {
+                "name": "Explore Mall Road",
+                "category": "Shopping",
+                "description": "Explore shops and local markets.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 3,
+                "area": "Manali",
+                "latitude": 32.2396,
+                "longitude": 77.1887
+            },
+            {
+                "name": "Try Adventure Activities",
+                "category": "Adventure",
+                "description": "Experience outdoor mountain activities.",
+                "cost": 1000,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Solang",
+                "latitude": 32.3167,
+                "longitude": 77.1550
+            },
+            {
+                "name": "Enjoy Himalayan Views",
+                "category": "Nature",
+                "description": "Relax while enjoying panoramic mountain views.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Manali",
+                "latitude": 32.2396,
+                "longitude": 77.1887
+            },
+            {
+                "name": "Visit Manu Temple",
+                "category": "History",
+                "description": "Visit the ancient temple in Old Manali.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 3,
+                "area": "Old Manali",
+                "latitude": 32.2500,
+                "longitude": 77.1830
+            },
+            {
+                "name": "Visit a Local Cafe",
+                "category": "Food",
+                "description": "Relax and try local food and beverages.",
+                "cost": 300,
+                "duration": 1.5,
+                "best_time": "Afternoon",
+                "priority": 3,
+                "area": "Old Manali",
+                "latitude": 32.2460,
+                "longitude": 77.1850
+            },
+            {
+                "name": "Explore Nature Trails",
+                "category": "Nature",
+                "description": "Take a relaxed walk through the surrounding landscape.",
+                "cost": 200,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Manali",
+                "latitude": 32.2396,
+                "longitude": 77.1887
+            }
+        ]
+    },
+
+    {
+        "name": "Jaipur",
+        "description": "The Pink City, famous for forts, palaces, markets and Rajasthani culture.",
+        "accommodation_per_room": 1800,
+        "food_per_person": 600,
+        "transport_per_day": 900,
+        "activities": [
+            {
+                "name": "Visit Amber Fort",
+                "category": "History",
+                "description": "Explore the famous hilltop fort.",
+                "cost": 200,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Amer",
+                "latitude": 26.9855,
+                "longitude": 75.8513
+            },
+            {
+                "name": "Explore City Palace",
+                "category": "History",
+                "description": "Visit Jaipur's royal palace complex.",
+                "cost": 300,
+                "duration": 2.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Old Jaipur",
+                "latitude": 26.9258,
+                "longitude": 75.8237
+            },
+            {
+                "name": "Visit Hawa Mahal",
+                "category": "History",
+                "description": "See Jaipur's iconic Palace of Winds.",
+                "cost": 100,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Old Jaipur",
+                "latitude": 26.9239,
+                "longitude": 75.8267
+            },
+            {
+                "name": "Visit Jantar Mantar",
+                "category": "History",
+                "description": "Explore the historic astronomical observatory.",
+                "cost": 100,
+                "duration": 1.5,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Old Jaipur",
+                "latitude": 26.9247,
+                "longitude": 75.8246
+            },
+            {
+                "name": "Explore Local Markets",
+                "category": "Shopping",
+                "description": "Shop for traditional handicrafts and textiles.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Old Jaipur",
+                "latitude": 26.9196,
+                "longitude": 75.8267
+            },
+            {
+                "name": "Visit Jal Mahal",
+                "category": "Nature",
+                "description": "See the beautiful palace surrounded by water.",
+                "cost": 0,
+                "duration": 1,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Jal Mahal",
+                "latitude": 26.9539,
+                "longitude": 75.8461
+            },
+            {
+                "name": "Try Rajasthani Cuisine",
+                "category": "Food",
+                "description": "Experience traditional Rajasthani dishes.",
+                "cost": 400,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Old Jaipur",
+                "latitude": 26.9196,
+                "longitude": 75.8267
+            },
+            {
+                "name": "Visit Albert Hall Museum",
+                "category": "History",
+                "description": "Explore Jaipur's famous museum.",
+                "cost": 200,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Ram Niwas Garden",
+                "latitude": 26.9116,
+                "longitude": 75.8197
+            },
+            {
+                "name": "Visit Nahargarh Fort",
+                "category": "History",
+                "description": "Enjoy historical architecture and city views.",
+                "cost": 200,
+                "duration": 3,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Nahargarh",
+                "latitude": 26.9370,
+                "longitude": 75.8150
+            },
+            {
+                "name": "Explore Patrika Gate",
+                "category": "Culture",
+                "description": "Visit one of Jaipur's colorful architectural landmarks.",
+                "cost": 0,
+                "duration": 1,
+                "best_time": "Evening",
+                "priority": 3,
+                "area": "Jawahar Circle",
+                "latitude": 26.8508,
+                "longitude": 75.8056
+            }
+        ]
+    },
+
+    {
+        "name": "Delhi",
+        "description": "India's capital, known for historic monuments, culture, food and vibrant markets.",
+        "accommodation_per_room": 2200,
+        "food_per_person": 750,
+        "transport_per_day": 1000,
+        "activities": [
+            {
+                "name": "Visit Red Fort",
+                "category": "History",
+                "description": "Explore the historic Mughal-era Red Fort.",
+                "cost": 200,
+                "duration": 2.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Old Delhi",
+                "latitude": 28.6562,
+                "longitude": 77.2410
+            },
+            {
+                "name": "Visit Jama Masjid",
+                "category": "History",
+                "description": "Visit one of India's most famous historic mosques.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Old Delhi",
+                "latitude": 28.6507,
+                "longitude": 77.2334
+            },
+            {
+                "name": "Explore Chandni Chowk",
+                "category": "Shopping",
+                "description": "Explore one of Delhi's oldest markets.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 5,
+                "area": "Old Delhi",
+                "latitude": 28.6506,
+                "longitude": 77.2303
+            },
+            {
+                "name": "Visit India Gate",
+                "category": "History",
+                "description": "See Delhi's famous war memorial.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Central Delhi",
+                "latitude": 28.6129,
+                "longitude": 77.2295
+            },
+            {
+                "name": "Visit Humayun's Tomb",
+                "category": "History",
+                "description": "Explore the magnificent Mughal garden tomb.",
+                "cost": 200,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "South Delhi",
+                "latitude": 28.5933,
+                "longitude": 77.2507
+            },
+            {
+                "name": "Visit Qutub Minar",
+                "category": "History",
+                "description": "Explore the famous UNESCO-listed monument.",
+                "cost": 200,
+                "duration": 2.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Mehrauli",
+                "latitude": 28.5245,
+                "longitude": 77.1855
+            },
+            {
+                "name": "Explore Lodhi Garden",
+                "category": "Nature",
+                "description": "Relax among gardens and historic tombs.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 3,
+                "area": "Central Delhi",
+                "latitude": 28.5933,
+                "longitude": 77.2197
+            },
+            {
+                "name": "Try Delhi Street Food",
+                "category": "Food",
+                "description": "Taste popular local dishes and street food.",
+                "cost": 400,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Old Delhi",
+                "latitude": 28.6506,
+                "longitude": 77.2303
+            }
+        ]
+    },
+
+    {
+        "name": "Agra",
+        "description": "A historic city famous for the Taj Mahal, Mughal architecture and rich heritage.",
+        "accommodation_per_room": 1800,
+        "food_per_person": 600,
+        "transport_per_day": 800,
+        "activities": [
+            {
+                "name": "Visit Taj Mahal",
+                "category": "History",
+                "description": "Visit India's iconic monument of love.",
+                "cost": 500,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Taj Area",
+                "latitude": 27.1751,
+                "longitude": 78.0421
+            },
+            {
+                "name": "Explore Agra Fort",
+                "category": "History",
+                "description": "Explore the grand Mughal fortress.",
+                "cost": 300,
+                "duration": 2.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Agra Fort",
+                "latitude": 27.1795,
+                "longitude": 78.0211
+            },
+            {
+                "name": "Visit Mehtab Bagh",
+                "category": "Nature",
+                "description": "Enjoy views of the Taj Mahal from the gardens.",
+                "cost": 50,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Taj Area",
+                "latitude": 27.1799,
+                "longitude": 78.0420
+            },
+            {
+                "name": "Explore Itmad-ud-Daulah",
+                "category": "History",
+                "description": "Visit the elegant Mughal-era tomb.",
+                "cost": 200,
+                "duration": 1.5,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Yamuna",
+                "latitude": 27.1929,
+                "longitude": 78.0303
+            },
+            {
+                "name": "Explore Kinari Bazaar",
+                "category": "Shopping",
+                "description": "Shop for handicrafts, textiles and local products.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 3,
+                "area": "Old Agra",
+                "latitude": 27.1810,
+                "longitude": 78.0100
+            },
+            {
+                "name": "Try Mughlai Cuisine",
+                "category": "Food",
+                "description": "Experience traditional Mughlai dishes.",
+                "cost": 400,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Taj Area",
+                "latitude": 27.1751,
+                "longitude": 78.0421
+            }
+        ]
+    },
+
+    {
+        "name": "Udaipur",
+        "description": "The City of Lakes, known for palaces, lakes, romantic views and Rajasthani culture.",
+        "accommodation_per_room": 2000,
+        "food_per_person": 700,
+        "transport_per_day": 900,
+        "activities": [
+            {
+                "name": "Visit City Palace",
+                "category": "History",
+                "description": "Explore the grand palace overlooking Lake Pichola.",
+                "cost": 300,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Old Udaipur",
+                "latitude": 24.5764,
+                "longitude": 73.6835
+            },
+            {
+                "name": "Take a Lake Pichola Boat Ride",
+                "category": "Nature",
+                "description": "Enjoy scenic views of Udaipur from the lake.",
+                "cost": 600,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Lake Pichola",
+                "latitude": 24.5727,
+                "longitude": 73.6799
+            },
+            {
+                "name": "Visit Jagdish Temple",
+                "category": "Culture",
+                "description": "Visit the historic temple in the heart of the old city.",
+                "cost": 0,
+                "duration": 1,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Old Udaipur",
+                "latitude": 24.5764,
+                "longitude": 73.6847
+            },
+            {
+                "name": "Explore Saheliyon Ki Bari",
+                "category": "Nature",
+                "description": "Relax in the historic garden complex.",
+                "cost": 50,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 3,
+                "area": "Fateh Sagar",
+                "latitude": 24.6030,
+                "longitude": 73.6770
+            },
+            {
+                "name": "Visit Sajjangarh Palace",
+                "category": "History",
+                "description": "Enjoy panoramic views from the hilltop palace.",
+                "cost": 100,
+                "duration": 2.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Monsoon Palace",
+                "latitude": 24.5942,
+                "longitude": 73.6386
+            },
+            {
+                "name": "Explore Local Markets",
+                "category": "Shopping",
+                "description": "Shop for traditional Rajasthani handicrafts.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 3,
+                "area": "Old Udaipur",
+                "latitude": 24.5760,
+                "longitude": 73.6830
+            },
+            {
+                "name": "Try Rajasthani Thali",
+                "category": "Food",
+                "description": "Enjoy traditional Rajasthani cuisine.",
+                "cost": 400,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Old Udaipur",
+                "latitude": 24.5760,
+                "longitude": 73.6830
+            }
+        ]
+    },
+
+    {
+        "name": "Jodhpur",
+        "description": "The Blue City, famous for Mehrangarh Fort, historic streets and Rajasthani culture.",
+        "accommodation_per_room": 1800,
+        "food_per_person": 650,
+        "transport_per_day": 850,
+        "activities": [
+            {
+                "name": "Visit Mehrangarh Fort",
+                "category": "History",
+                "description": "Explore one of India's most impressive forts.",
+                "cost": 200,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Mehrangarh",
+                "latitude": 26.2980,
+                "longitude": 73.0189
+            },
+            {
+                "name": "Visit Jaswant Thada",
+                "category": "History",
+                "description": "Explore the elegant marble memorial.",
+                "cost": 50,
+                "duration": 1,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Mehrangarh",
+                "latitude": 26.2955,
+                "longitude": 73.0200
+            },
+            {
+                "name": "Explore Blue City",
+                "category": "Culture",
+                "description": "Walk through Jodhpur's famous blue-painted neighborhoods.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 5,
+                "area": "Old Jodhpur",
+                "latitude": 26.2915,
+                "longitude": 73.0240
+            },
+            {
+                "name": "Visit Umaid Bhawan Palace",
+                "category": "History",
+                "description": "Explore the magnificent royal palace and museum.",
+                "cost": 150,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Umaid",
+                "latitude": 26.2818,
+                "longitude": 73.0470
+            },
+            {
+                "name": "Explore Clock Tower Market",
+                "category": "Shopping",
+                "description": "Explore local markets and spices.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Old Jodhpur",
+                "latitude": 26.2957,
+                "longitude": 73.0240
+            },
+            {
+                "name": "Try Jodhpuri Cuisine",
+                "category": "Food",
+                "description": "Taste traditional dishes from Rajasthan.",
+                "cost": 350,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Old Jodhpur",
+                "latitude": 26.2957,
+                "longitude": 73.0240
+            }
+        ]
+    },
+
+    {
+        "name": "Jaisalmer",
+        "description": "The Golden City, known for its desert landscapes, forts, havelis and camel safaris.",
+        "accommodation_per_room": 1700,
+        "food_per_person": 650,
+        "transport_per_day": 900,
+        "activities": [
+            {
+                "name": "Explore Jaisalmer Fort",
+                "category": "History",
+                "description": "Explore the living fort rising above the Golden City.",
+                "cost": 100,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Jaisalmer Fort",
+                "latitude": 26.9124,
+                "longitude": 70.9120
+            },
+            {
+                "name": "Visit Patwon Ki Haveli",
+                "category": "History",
+                "description": "Explore the ornate historic haveli complex.",
+                "cost": 150,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Old Jaisalmer",
+                "latitude": 26.9118,
+                "longitude": 70.9150
+            },
+            {
+                "name": "Explore Gadisar Lake",
+                "category": "Nature",
+                "description": "Relax beside the historic desert lake.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Gadisar",
+                "latitude": 26.9000,
+                "longitude": 70.9260
+            },
+            {
+                "name": "Camel Safari",
+                "category": "Adventure",
+                "description": "Experience the Thar Desert on a traditional camel safari.",
+                "cost": 800,
+                "duration": 3,
+                "best_time": "Afternoon",
+                "priority": 5,
+                "area": "Sam Dunes",
+                "latitude": 26.8775,
+                "longitude": 70.5230
+            },
+            {
+                "name": "Desert Sunset",
+                "category": "Nature",
+                "description": "Watch the sunset across the Thar Desert.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Sam Dunes",
+                "latitude": 26.8775,
+                "longitude": 70.5230
+            },
+            {
+                "name": "Try Rajasthani Folk Food",
+                "category": "Food",
+                "description": "Enjoy traditional desert-region cuisine.",
+                "cost": 400,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Jaisalmer",
+                "latitude": 26.9124,
+                "longitude": 70.9120
+            }
+        ]
+    },
+
+    {
+        "name": "Shimla",
+        "description": "A Himalayan hill station known for colonial architecture, mountain views and pleasant weather.",
+        "accommodation_per_room": 2200,
+        "food_per_person": 700,
+        "transport_per_day": 1000,
+        "activities": [
+            {
+                "name": "Explore Mall Road",
+                "category": "Shopping",
+                "description": "Walk through Shimla's famous central shopping street.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 5,
+                "area": "Shimla Centre",
+                "latitude": 31.1048,
+                "longitude": 77.1734
+            },
+            {
+                "name": "Visit The Ridge",
+                "category": "Nature",
+                "description": "Enjoy panoramic views from Shimla's central ridge.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Shimla Centre",
+                "latitude": 31.1049,
+                "longitude": 77.1740
+            },
+            {
+                "name": "Visit Jakhu Temple",
+                "category": "Culture",
+                "description": "Visit the hilltop temple and enjoy city views.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Jakhu",
+                "latitude": 31.1046,
+                "longitude": 77.1820
+            },
+            {
+                "name": "Explore Christ Church",
+                "category": "History",
+                "description": "Visit Shimla's iconic colonial-era church.",
+                "cost": 0,
+                "duration": 1,
+                "best_time": "Morning",
+                "priority": 3,
+                "area": "Shimla Centre",
+                "latitude": 31.1047,
+                "longitude": 77.1733
+            },
+            {
+                "name": "Visit Kufri",
+                "category": "Adventure",
+                "description": "Explore the mountain scenery and outdoor activities around Kufri.",
+                "cost": 300,
+                "duration": 4,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Kufri",
+                "latitude": 31.0970,
+                "longitude": 77.2670
+            },
+            {
+                "name": "Explore Himalayan Nature Park",
+                "category": "Nature",
+                "description": "Explore mountain landscapes and Himalayan wildlife.",
+                "cost": 50,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Kufri",
+                "latitude": 31.1010,
+                "longitude": 77.2660
+            },
+            {
+                "name": "Try Himachali Food",
+                "category": "Food",
+                "description": "Taste traditional Himachali dishes.",
+                "cost": 350,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Shimla Centre",
+                "latitude": 31.1048,
+                "longitude": 77.1734
+            }
+        ]
+    },
+
+    {
+        "name": "Dharamshala",
+        "description": "A peaceful Himalayan destination known for Tibetan culture, monasteries and mountain scenery.",
+        "accommodation_per_room": 2000,
+        "food_per_person": 650,
+        "transport_per_day": 900,
+        "activities": [
+            {
+                "name": "Visit Dalai Lama Temple",
+                "category": "Culture",
+                "description": "Explore the peaceful Tibetan temple complex.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "McLeod Ganj",
+                "latitude": 32.2426,
+                "longitude": 76.3213
+            },
+            {
+                "name": "Explore McLeod Ganj",
+                "category": "Culture",
+                "description": "Walk through the vibrant Tibetan-influenced town.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 5,
+                "area": "McLeod Ganj",
+                "latitude": 32.2420,
+                "longitude": 76.3210
+            },
+            {
+                "name": "Visit Bhagsu Waterfall",
+                "category": "Nature",
+                "description": "Hike to the scenic waterfall near McLeod Ganj.",
+                "cost": 0,
+                "duration": 2.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Bhagsu",
+                "latitude": 32.2480,
+                "longitude": 76.3220
+            },
+            {
+                "name": "Explore Bhagsunag Temple",
+                "category": "Culture",
+                "description": "Visit the historic temple near Bhagsu village.",
+                "cost": 0,
+                "duration": 1,
+                "best_time": "Morning",
+                "priority": 3,
+                "area": "Bhagsu",
+                "latitude": 32.2470,
+                "longitude": 76.3230
+            },
+            {
+                "name": "Trek to Triund",
+                "category": "Adventure",
+                "description": "Experience one of the region's famous Himalayan treks.",
+                "cost": 500,
+                "duration": 6,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Triund",
+                "latitude": 32.2820,
+                "longitude": 76.3610
+            },
+            {
+                "name": "Try Tibetan Food",
+                "category": "Food",
+                "description": "Taste traditional Tibetan dishes and local specialties.",
+                "cost": 350,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "McLeod Ganj",
+                "latitude": 32.2420,
+                "longitude": 76.3210
+            }
+        ]
+    },
+
+    {
+        "name": "Rishikesh",
+        "description": "A spiritual and adventure destination known for yoga, rafting, temples and the Ganges.",
+        "accommodation_per_room": 1800,
+        "food_per_person": 600,
+        "transport_per_day": 800,
+        "activities": [
+            {
+                "name": "River Rafting",
+                "category": "Adventure",
+                "description": "Experience white-water rafting on the Ganges.",
+                "cost": 1000,
+                "duration": 4,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Ganges",
+                "latitude": 30.1030,
+                "longitude": 78.2940
+            },
+            {
+                "name": "Visit Laxman Jhula",
+                "category": "Culture",
+                "description": "Explore the famous suspension bridge area and riverside surroundings.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Tapovan",
+                "latitude": 30.1250,
+                "longitude": 78.3270
+            },
+            {
+                "name": "Attend Ganga Aarti",
+                "category": "Culture",
+                "description": "Experience the spiritual evening ceremony beside the Ganges.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Triveni Ghat",
+                "latitude": 30.0869,
+                "longitude": 78.2676
+            },
+            {
+                "name": "Explore Beatles Ashram",
+                "category": "Culture",
+                "description": "Explore the historic ashram and its artwork.",
+                "cost": 150,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Swarg Ashram",
+                "latitude": 30.1114,
+                "longitude": 78.3174
+            },
+            {
+                "name": "Try Yoga Session",
+                "category": "Nature",
+                "description": "Experience a relaxing yoga session in the yoga capital of the world.",
+                "cost": 300,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Tapovan",
+                "latitude": 30.1250,
+                "longitude": 78.3270
+            },
+            {
+                "name": "Explore Local Cafes",
+                "category": "Food",
+                "description": "Relax at riverside cafes and try local food.",
+                "cost": 300,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 3,
+                "area": "Tapovan",
+                "latitude": 30.1250,
+                "longitude": 78.3270
+            }
+        ]
+    },
+
+    {
+        "name": "Mumbai",
+        "description": "India's financial capital, known for colonial architecture, beaches, food and vibrant city life.",
+        "accommodation_per_room": 3000,
+        "food_per_person": 900,
+        "transport_per_day": 1400,
+        "activities": [
+            {
+                "name": "Visit Gateway of India",
+                "category": "History",
+                "description": "See Mumbai's iconic waterfront monument.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Colaba",
+                "latitude": 18.9220,
+                "longitude": 72.8347
+            },
+            {
+                "name": "Explore Colaba Causeway",
+                "category": "Shopping",
+                "description": "Shop for souvenirs, clothing and local products.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Colaba",
+                "latitude": 18.9220,
+                "longitude": 72.8310
+            },
+            {
+                "name": "Visit Chhatrapati Shivaji Terminus",
+                "category": "History",
+                "description": "Admire Mumbai's magnificent historic railway station.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Fort",
+                "latitude": 18.9402,
+                "longitude": 72.8356
+            },
+            {
+                "name": "Explore Marine Drive",
+                "category": "Nature",
+                "description": "Walk along Mumbai's famous seaside boulevard.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Marine Drive",
+                "latitude": 18.9430,
+                "longitude": 72.8238
+            },
+            {
+                "name": "Visit Elephanta Caves",
+                "category": "History",
+                "description": "Explore the ancient cave temples on Elephanta Island.",
+                "cost": 500,
+                "duration": 4,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Elephanta",
+                "latitude": 18.9633,
+                "longitude": 72.9315
+            },
+            {
+                "name": "Relax at Juhu Beach",
+                "category": "Beaches",
+                "description": "Enjoy Mumbai's famous beach and sunset atmosphere.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Juhu",
+                "latitude": 19.0988,
+                "longitude": 72.8260
+            },
+            {
+                "name": "Try Mumbai Street Food",
+                "category": "Food",
+                "description": "Taste famous local dishes and snacks.",
+                "cost": 400,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "South Mumbai",
+                "latitude": 18.9400,
+                "longitude": 72.8300
+            }
+        ]
+    },
+
+    {
+        "name": "Bengaluru",
+        "description": "India's technology hub, known for gardens, modern culture, food and pleasant weather.",
+        "accommodation_per_room": 2200,
+        "food_per_person": 750,
+        "transport_per_day": 1000,
+        "activities": [
+            {
+                "name": "Visit Bangalore Palace",
+                "category": "History",
+                "description": "Explore the grand palace and its historic architecture.",
+                "cost": 300,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Central Bengaluru",
+                "latitude": 12.9987,
+                "longitude": 77.5920
+            },
+            {
+                "name": "Explore Lalbagh Botanical Garden",
+                "category": "Nature",
+                "description": "Walk through one of Bengaluru's famous botanical gardens.",
+                "cost": 50,
+                "duration": 2.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "South Bengaluru",
+                "latitude": 12.9507,
+                "longitude": 77.5848
+            },
+            {
+                "name": "Visit Cubbon Park",
+                "category": "Nature",
+                "description": "Relax among greenery in the heart of the city.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Central Bengaluru",
+                "latitude": 12.9763,
+                "longitude": 77.5929
+            },
+            {
+                "name": "Explore Vidhana Soudha",
+                "category": "History",
+                "description": "See Bengaluru's famous government building.",
+                "cost": 0,
+                "duration": 1,
+                "best_time": "Afternoon",
+                "priority": 3,
+                "area": "Central Bengaluru",
+                "latitude": 12.9797,
+                "longitude": 77.5907
+            },
+            {
+                "name": "Explore Church Street",
+                "category": "Shopping",
+                "description": "Explore cafes, bookstores and shops.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Central Bengaluru",
+                "latitude": 12.9756,
+                "longitude": 77.6050
+            },
+            {
+                "name": "Try South Indian Food",
+                "category": "Food",
+                "description": "Taste traditional Karnataka and South Indian dishes.",
+                "cost": 350,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Central Bengaluru",
+                "latitude": 12.9756,
+                "longitude": 77.6050
+            }
+        ]
+    },
+
+    {
+        "name": "Mysuru",
+        "description": "A heritage city famous for Mysore Palace, royal culture, gardens and traditional cuisine.",
+        "accommodation_per_room": 1800,
+        "food_per_person": 600,
+        "transport_per_day": 800,
+        "activities": [
+            {
+                "name": "Visit Mysore Palace",
+                "category": "History",
+                "description": "Explore the magnificent former royal residence.",
+                "cost": 200,
+                "duration": 2.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Mysore Centre",
+                "latitude": 12.3052,
+                "longitude": 76.6552
+            },
+            {
+                "name": "Visit Chamundeshwari Temple",
+                "category": "Culture",
+                "description": "Visit the famous hilltop temple overlooking Mysuru.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Chamundi Hills",
+                "latitude": 12.2724,
+                "longitude": 76.6730
+            },
+            {
+                "name": "Explore Brindavan Gardens",
+                "category": "Nature",
+                "description": "Enjoy the famous landscaped gardens and fountains.",
+                "cost": 100,
+                "duration": 2.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Krishna Raja Sagar",
+                "latitude": 12.4244,
+                "longitude": 76.5720
+            },
+            {
+                "name": "Visit St Philomena's Cathedral",
+                "category": "History",
+                "description": "Explore the impressive neo-Gothic cathedral.",
+                "cost": 0,
+                "duration": 1,
+                "best_time": "Morning",
+                "priority": 3,
+                "area": "Mysore Centre",
+                "latitude": 12.3240,
+                "longitude": 76.6490
+            },
+            {
+                "name": "Explore Devaraja Market",
+                "category": "Shopping",
+                "description": "Explore Mysuru's colorful traditional market.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Mysore Centre",
+                "latitude": 12.3120,
+                "longitude": 76.6510
+            },
+            {
+                "name": "Try Mysore Pak",
+                "category": "Food",
+                "description": "Taste Mysuru's famous traditional sweet.",
+                "cost": 250,
+                "duration": 1,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Mysore Centre",
+                "latitude": 12.3120,
+                "longitude": 76.6510
+            }
+        ]
+    },
+
+    {
+        "name": "Ooty",
+        "description": "A scenic hill station known for tea gardens, lakes, gardens and Nilgiri mountain landscapes.",
+        "accommodation_per_room": 2200,
+        "food_per_person": 700,
+        "transport_per_day": 900,
+        "activities": [
+            {
+                "name": "Explore Ooty Botanical Gardens",
+                "category": "Nature",
+                "description": "Walk through the famous botanical gardens.",
+                "cost": 50,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Ooty",
+                "latitude": 11.4160,
+                "longitude": 76.7110
+            },
+            {
+                "name": "Visit Ooty Lake",
+                "category": "Nature",
+                "description": "Enjoy the lake and surrounding mountain scenery.",
+                "cost": 150,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Ooty",
+                "latitude": 11.4020,
+                "longitude": 76.6930
+            },
+            {
+                "name": "Explore Tea Gardens",
+                "category": "Nature",
+                "description": "Explore the beautiful tea-growing landscapes of the Nilgiris.",
+                "cost": 100,
+                "duration": 2.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Tea Estates",
+                "latitude": 11.4100,
+                "longitude": 76.6900
+            },
+            {
+                "name": "Ride the Nilgiri Mountain Railway",
+                "category": "Adventure",
+                "description": "Experience the historic mountain railway.",
+                "cost": 500,
+                "duration": 4,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Nilgiri Railway",
+                "latitude": 11.4102,
+                "longitude": 76.6950
+            },
+            {
+                "name": "Visit Doddabetta Peak",
+                "category": "Nature",
+                "description": "Enjoy panoramic views from the highest peak in the Nilgiris.",
+                "cost": 50,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Doddabetta",
+                "latitude": 11.4080,
+                "longitude": 76.7350
+            },
+            {
+                "name": "Explore Ooty Market",
+                "category": "Shopping",
+                "description": "Shop for chocolates, tea and local products.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 3,
+                "area": "Ooty",
+                "latitude": 11.4100,
+                "longitude": 76.6950
+            },
+            {
+                "name": "Try Nilgiri Tea",
+                "category": "Food",
+                "description": "Taste locally grown Nilgiri tea.",
+                "cost": 250,
+                "duration": 1,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Ooty",
+                "latitude": 11.4100,
+                "longitude": 76.6950
+            }
+        ]
+    },
+
+    {
+        "name": "Chennai",
+        "description": "A major South Indian city known for beaches, temples, culture and Tamil cuisine.",
+        "accommodation_per_room": 2200,
+        "food_per_person": 700,
+        "transport_per_day": 1000,
+        "activities": [
+            {
+                "name": "Relax at Marina Beach",
+                "category": "Beaches",
+                "description": "Walk along one of India's famous urban beaches.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Marina",
+                "latitude": 13.0500,
+                "longitude": 80.2824
+            },
+            {
+                "name": "Visit Kapaleeshwarar Temple",
+                "category": "Culture",
+                "description": "Explore the historic Dravidian-style temple.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Mylapore",
+                "latitude": 13.0339,
+                "longitude": 80.2697
+            },
+            {
+                "name": "Visit Fort St George",
+                "category": "History",
+                "description": "Explore one of Chennai's important colonial landmarks.",
+                "cost": 200,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Fort",
+                "latitude": 13.0809,
+                "longitude": 80.2870
+            },
+            {
+                "name": "Explore Government Museum",
+                "category": "History",
+                "description": "Explore art, archaeology and cultural collections.",
+                "cost": 100,
+                "duration": 2.5,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Egmore",
+                "latitude": 13.0694,
+                "longitude": 80.2609
+            },
+            {
+                "name": "Explore T Nagar",
+                "category": "Shopping",
+                "description": "Explore one of Chennai's busiest shopping districts.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "T Nagar",
+                "latitude": 13.0418,
+                "longitude": 80.2341
+            },
+            {
+                "name": "Try South Indian Cuisine",
+                "category": "Food",
+                "description": "Taste traditional Tamil and South Indian dishes.",
+                "cost": 350,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Mylapore",
+                "latitude": 13.0339,
+                "longitude": 80.2697
+            }
+        ]
+    },
+
+    {
+        "name": "Kolkata",
+        "description": "The City of Joy, known for colonial architecture, literature, art and Bengali cuisine.",
+        "accommodation_per_room": 2000,
+        "food_per_person": 650,
+        "transport_per_day": 900,
+        "activities": [
+            {
+                "name": "Visit Victoria Memorial",
+                "category": "History",
+                "description": "Explore Kolkata's grand colonial-era memorial.",
+                "cost": 100,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Maidan",
+                "latitude": 22.5448,
+                "longitude": 88.3426
+            },
+            {
+                "name": "Explore Howrah Bridge",
+                "category": "History",
+                "description": "See one of Kolkata's most iconic landmarks.",
+                "cost": 0,
+                "duration": 1,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Howrah",
+                "latitude": 22.5958,
+                "longitude": 88.2636
+            },
+            {
+                "name": "Visit Indian Museum",
+                "category": "History",
+                "description": "Explore one of India's oldest and largest museums.",
+                "cost": 100,
+                "duration": 2.5,
+                "best_time": "Afternoon",
+                "priority": 5,
+                "area": "Central Kolkata",
+                "latitude": 22.5579,
+                "longitude": 88.3506
+            },
+            {
+                "name": "Explore Park Street",
+                "category": "Food",
+                "description": "Experience Kolkata's famous restaurants and nightlife.",
+                "cost": 400,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Park Street",
+                "latitude": 22.5535,
+                "longitude": 88.3529
+            },
+            {
+                "name": "Visit Kalighat Temple",
+                "category": "Culture",
+                "description": "Visit one of Kolkata's most important temples.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Kalighat",
+                "latitude": 22.5204,
+                "longitude": 88.3425
+            },
+            {
+                "name": "Explore New Market",
+                "category": "Shopping",
+                "description": "Explore Kolkata's historic shopping district.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Central Kolkata",
+                "latitude": 22.5602,
+                "longitude": 88.3516
+            },
+            {
+                "name": "Try Bengali Cuisine",
+                "category": "Food",
+                "description": "Taste traditional Bengali dishes and sweets.",
+                "cost": 350,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Central Kolkata",
+                "latitude": 22.5602,
+                "longitude": 88.3516
+            }
+        ]
+    },
+
+    {
+        "name": "Darjeeling",
+        "description": "A Himalayan hill station famous for tea gardens, mountain views and colonial heritage.",
+        "accommodation_per_room": 2200,
+        "food_per_person": 700,
+        "transport_per_day": 900,
+        "activities": [
+            {
+                "name": "Watch Sunrise at Tiger Hill",
+                "category": "Nature",
+                "description": "Experience spectacular Himalayan sunrise views.",
+                "cost": 300,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Tiger Hill",
+                "latitude": 27.0130,
+                "longitude": 88.3190
+            },
+            {
+                "name": "Visit Batasia Loop",
+                "category": "Nature",
+                "description": "Explore the scenic railway loop and mountain views.",
+                "cost": 50,
+                "duration": 1.5,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Ghoom",
+                "latitude": 27.0060,
+                "longitude": 88.2450
+            },
+            {
+                "name": "Explore Darjeeling Himalayan Railway",
+                "category": "Adventure",
+                "description": "Experience the famous toy train through the hills.",
+                "cost": 600,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Darjeeling",
+                "latitude": 27.0410,
+                "longitude": 88.2663
+            },
+            {
+                "name": "Visit Himalayan Mountaineering Institute",
+                "category": "Adventure",
+                "description": "Learn about Himalayan mountaineering history.",
+                "cost": 100,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Darjeeling",
+                "latitude": 27.0560,
+                "longitude": 88.2540
+            },
+            {
+                "name": "Explore Tea Gardens",
+                "category": "Nature",
+                "description": "Explore Darjeeling's famous tea-growing landscapes.",
+                "cost": 200,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Tea Estates",
+                "latitude": 27.0500,
+                "longitude": 88.2500
+            },
+            {
+                "name": "Explore Mall Road",
+                "category": "Shopping",
+                "description": "Explore shops and local products around Darjeeling.",
+                "cost": 0,
+                "duration": 2,
+                "best_time": "Evening",
+                "priority": 3,
+                "area": "Darjeeling",
+                "latitude": 27.0410,
+                "longitude": 88.2663
+            },
+            {
+                "name": "Try Darjeeling Tea",
+                "category": "Food",
+                "description": "Taste locally grown Darjeeling tea.",
+                "cost": 250,
+                "duration": 1,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Darjeeling",
+                "latitude": 27.0410,
+                "longitude": 88.2663
+            }
+        ]
+    },
+
+    {
+        "name": "Kerala",
+        "description": "A beautiful destination known for backwaters, beaches, forests and natural landscapes.",
+        "accommodation_per_room": 2500,
+        "food_per_person": 800,
+        "transport_per_day": 1200,
+        "activities": [
+            {
+                "name": "Explore Alleppey Backwaters",
+                "category": "Nature",
+                "description": "Experience Kerala's famous backwaters.",
+                "cost": 500,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Alleppey",
+                "latitude": 9.4981,
+                "longitude": 76.3388
+            },
+            {
+                "name": "Take a Houseboat Ride",
+                "category": "Adventure",
+                "description": "Enjoy a traditional Kerala houseboat experience.",
+                "cost": 1500,
+                "duration": 4,
+                "best_time": "Afternoon",
+                "priority": 5,
+                "area": "Alleppey",
+                "latitude": 9.4981,
+                "longitude": 76.3388
+            },
+            {
+                "name": "Visit Tea Plantations",
+                "category": "Nature",
+                "description": "Explore beautiful tea-growing regions.",
+                "cost": 200,
+                "duration": 2,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Munnar",
+                "latitude": 10.0889,
+                "longitude": 77.0595
+            },
+            {
+                "name": "Explore Eravikulam National Park",
+                "category": "Nature",
+                "description": "Explore the scenic mountain landscape and wildlife.",
+                "cost": 300,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Munnar",
+                "latitude": 10.1520,
+                "longitude": 77.0630
+            },
+            {
+                "name": "Visit Munnar",
+                "category": "Nature",
+                "description": "Explore the scenic hill station and surrounding landscapes.",
+                "cost": 300,
+                "duration": 4,
+                "best_time": "Morning",
+                "priority": 5,
+                "area": "Munnar",
+                "latitude": 10.0889,
+                "longitude": 77.0595
+            },
+            {
+                "name": "Explore Fort Kochi",
+                "category": "History",
+                "description": "Explore the historic streets of Fort Kochi.",
+                "cost": 200,
+                "duration": 3,
+                "best_time": "Morning",
+                "priority": 4,
+                "area": "Kochi",
+                "latitude": 9.9658,
+                "longitude": 76.2420
+            },
+            {
+                "name": "Visit Mattancherry Palace",
+                "category": "History",
+                "description": "Explore the historic palace and museum.",
+                "cost": 100,
+                "duration": 2,
+                "best_time": "Afternoon",
+                "priority": 4,
+                "area": "Kochi",
+                "latitude": 9.9594,
+                "longitude": 76.2590
+            },
+            {
+                "name": "Relax at Kovalam Beach",
+                "category": "Beaches",
+                "description": "Enjoy Kerala's scenic coastline.",
+                "cost": 200,
+                "duration": 3,
+                "best_time": "Afternoon",
+                "priority": 5,
+                "area": "Kovalam",
+                "latitude": 8.3988,
+                "longitude": 76.9960
+            },
+            {
+                "name": "Enjoy a Sunset by the Coast",
+                "category": "Nature",
+                "description": "Relax and watch the sunset along the coast.",
+                "cost": 0,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 4,
+                "area": "Kovalam",
+                "latitude": 8.3988,
+                "longitude": 76.9960
+            },
+            {
+                "name": "Try Traditional Kerala Food",
+                "category": "Food",
+                "description": "Experience traditional Kerala cuisine.",
+                "cost": 400,
+                "duration": 1.5,
+                "best_time": "Evening",
+                "priority": 5,
+                "area": "Kochi",
+                "latitude": 9.9658,
+                "longitude": 76.2420
+            }
+        ]
+    }
+]

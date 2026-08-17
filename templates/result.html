@@ -1,0 +1,1361 @@
+{% extends "base.html" %}
+
+{% block title %}
+Your Travel Plan
+{% endblock %}
+
+
+{% block content %}
+
+<style>
+
+    /* =====================================================
+       TRAVEL RESULT PAGE
+       ===================================================== */
+
+    .travel-result-page {
+        min-height: 100vh;
+        background: #f5f7fb;
+        color: #172033;
+        padding: 48px 20px 80px;
+    }
+
+
+    .travel-result-container {
+        width: min(1050px, 100%);
+        margin: 0 auto;
+    }
+
+
+    /* =====================================================
+       HEADER
+       ===================================================== */
+
+    .travel-result-header {
+        text-align: center;
+        margin-bottom: 38px;
+    }
+
+
+    .travel-result-header .small-title {
+        margin: 0 0 12px;
+        color: #2563eb;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+
+
+    .travel-result-header h1 {
+        margin: 0;
+        color: #182235;
+        font-size: clamp(36px, 5vw, 56px);
+        line-height: 1.05;
+        font-weight: 800;
+        letter-spacing: -1.5px;
+    }
+
+
+    .travel-result-header > p:last-child {
+        max-width: 720px;
+        margin: 18px auto 0;
+        color: #64748b;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+
+    /* =====================================================
+       SUMMARY CARDS
+       ===================================================== */
+
+    .travel-summary-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+        margin-bottom: 18px;
+    }
+
+
+    .travel-summary-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 24px 18px;
+        text-align: center;
+        box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+
+
+    .travel-summary-card .summary-icon {
+        display: block;
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+
+
+    .travel-summary-card h3 {
+        margin: 0;
+        color: #162033;
+        font-size: 22px;
+        font-weight: 800;
+    }
+
+
+    .travel-summary-card p {
+        margin: 5px 0 0;
+        color: #64748b;
+        font-size: 13px;
+    }
+
+
+    /* =====================================================
+       ESTIMATED COST
+       ===================================================== */
+
+    .travel-cost-banner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+
+        background: #111a2b;
+        color: #ffffff;
+
+        border-radius: 14px;
+        padding: 25px 28px;
+        margin-bottom: 18px;
+
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.10);
+    }
+
+
+    .travel-cost-banner h2 {
+        margin: 0 0 5px;
+        font-size: 22px;
+        font-weight: 800;
+    }
+
+
+    .travel-cost-banner p {
+        margin: 0;
+        color: #aebbd0;
+        font-size: 14px;
+    }
+
+
+    .travel-estimated-cost {
+        font-size: 34px;
+        font-weight: 850;
+        white-space: nowrap;
+    }
+
+
+    /* =====================================================
+       COST BREAKDOWN
+       ===================================================== */
+
+    .travel-cost-breakdown {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 28px;
+        margin-bottom: 18px;
+        box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+
+
+    .travel-cost-breakdown h2 {
+        margin: 0 0 18px;
+        font-size: 22px;
+        color: #172033;
+    }
+
+
+    .travel-cost-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+
+        padding: 15px 0;
+
+        border-bottom: 1px solid #e8edf3;
+
+        color: #334155;
+        font-size: 14px;
+    }
+
+
+    .travel-cost-row strong {
+        color: #172033;
+    }
+
+
+    .travel-cost-row.total {
+        padding-top: 20px;
+        border-bottom: none;
+
+        color: #172033;
+        font-size: 18px;
+    }
+
+
+    .travel-cost-row.total strong {
+        font-size: 22px;
+    }
+
+
+    .travel-room-info {
+        margin: 10px 0 0;
+        color: #64748b;
+        font-size: 13px;
+    }
+
+
+    /* =====================================================
+       BUDGET STATUS
+       ===================================================== */
+
+    .travel-budget-warning,
+    .travel-budget-success {
+        border-radius: 12px;
+        padding: 14px 18px;
+        margin-bottom: 28px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+
+    .travel-budget-warning {
+        background: #fff8e8;
+        border: 1px solid #f6df9e;
+        color: #a45b00;
+    }
+
+
+    .travel-budget-success {
+        background: #eefbf3;
+        border: 1px solid #c8efd7;
+        color: #167043;
+    }
+
+
+    /* =====================================================
+       INTERESTS
+       ===================================================== */
+
+    .travel-interests {
+        margin-bottom: 42px;
+    }
+
+
+    .travel-interests h2 {
+        margin: 0 0 12px;
+        font-size: 18px;
+        color: #172033;
+    }
+
+
+    .travel-interest-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+
+    .travel-interest-tag {
+        display: inline-flex;
+        align-items: center;
+
+        padding: 7px 12px;
+
+        border-radius: 999px;
+
+        background: #eef4ff;
+        color: #2563eb;
+
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+
+    /* =====================================================
+       ITINERARY HEADER
+       ===================================================== */
+
+    .travel-itinerary-heading {
+        margin-bottom: 22px;
+    }
+
+
+    .travel-itinerary-heading .small-title {
+        margin: 0 0 8px;
+        color: #2563eb;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+
+
+    .travel-itinerary-heading h2 {
+        margin: 0;
+        color: #172033;
+        font-size: 34px;
+        line-height: 1.15;
+    }
+
+
+    .travel-itinerary-heading > p:last-child {
+        margin: 10px 0 0;
+        color: #64748b;
+        font-size: 14px;
+    }
+
+
+    /* =====================================================
+       DAY CARD
+       ===================================================== */
+
+    .travel-day-card {
+        display: grid;
+        grid-template-columns: 110px minmax(0, 1fr) 150px;
+
+        background: #ffffff;
+
+        border: 1px solid #e2e8f0;
+        border-radius: 15px;
+
+        margin-bottom: 14px;
+
+        overflow: hidden;
+
+        box-shadow: 0 4px 18px rgba(15, 23, 42, 0.035);
+    }
+
+
+    /* =====================================================
+       DAY NUMBER
+       ===================================================== */
+
+    .travel-day-number {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+
+        padding: 28px 16px;
+
+        border-right: 1px solid #e8edf3;
+    }
+
+
+    .travel-day-number span {
+        color: #172033;
+        font-size: 15px;
+        font-weight: 700;
+    }
+
+
+    .travel-day-number strong {
+        display: block;
+        margin-top: 5px;
+
+        color: #172033;
+        font-size: 32px;
+        line-height: 1;
+        font-weight: 850;
+    }
+
+
+    /* =====================================================
+       ACTIVITIES AREA
+       ===================================================== */
+
+    .travel-day-activities {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0;
+
+        min-width: 0;
+    }
+
+
+    .travel-activity {
+        position: relative;
+
+        padding: 25px 24px 24px;
+
+        min-width: 0;
+    }
+
+
+    .travel-activity + .travel-activity {
+        border-left: 1px solid #e8edf3;
+    }
+
+
+    /* =====================================================
+       COLORED ACTIVITY ACCENT
+       ===================================================== */
+
+    .travel-activity::before {
+        content: "";
+        position: absolute;
+
+        left: 0;
+        top: 20px;
+        bottom: 20px;
+
+        width: 3px;
+
+        border-radius: 0 4px 4px 0;
+
+        background: #2563eb;
+    }
+
+
+    .travel-activity:nth-child(2)::before {
+        background: #7c3aed;
+    }
+
+
+    /* =====================================================
+       TIME
+       ===================================================== */
+
+    .travel-activity-time {
+        margin-bottom: 10px;
+
+        color: #64748b;
+
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+
+    .travel-activity-time.morning {
+        color: #25805a;
+    }
+
+
+    .travel-activity-time.afternoon {
+        color: #d97706;
+    }
+
+
+    .travel-activity-time.evening {
+        color: #7c3aed;
+    }
+
+
+    /* =====================================================
+       ACTIVITY TITLE
+       ===================================================== */
+
+    .travel-activity h3 {
+        margin: 0 0 10px;
+
+        color: #172033;
+
+        font-size: 18px;
+        line-height: 1.3;
+        font-weight: 800;
+    }
+
+
+    /* =====================================================
+       ACTIVITY META
+       ===================================================== */
+
+    .travel-activity-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+
+        margin-bottom: 10px;
+
+        color: #64748b;
+
+        font-size: 13px;
+    }
+
+
+    .travel-activity-meta span {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+
+    /* =====================================================
+       DESCRIPTION
+       ===================================================== */
+
+    .travel-activity-description {
+        margin: 0;
+
+        color: #64748b;
+
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* =====================================================
+       TRAVEL INFORMATION
+       ===================================================== */
+
+    .travel-route-info {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+
+        margin-top: 10px;
+
+        color: #64748b;
+
+        font-size: 12px;
+    }
+
+
+    .travel-route-info .travel-distance {
+        color: #64748b;
+    }
+
+
+    .travel-route-info .travel-time {
+        color: #2563eb;
+        font-weight: 700;
+    }
+
+
+    /* =====================================================
+       DAY SUMMARY
+       ===================================================== */
+
+    .travel-day-summary {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+
+        padding: 24px 20px;
+
+        border-left: 1px solid #e8edf3;
+    }
+
+
+    .travel-day-summary .summary-line {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+
+        color: #64748b;
+
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+
+    .travel-day-summary .summary-value {
+        color: #172033;
+        font-weight: 700;
+    }
+
+
+    .travel-day-summary .cost-pill {
+        display: inline-flex;
+        width: fit-content;
+
+        padding: 5px 9px;
+
+        border-radius: 999px;
+
+        background: #eef4ff;
+        color: #2563eb;
+
+        font-size: 11px;
+        font-weight: 700;
+    }
+
+
+    /* =====================================================
+       ACTION
+       ===================================================== */
+
+    .travel-result-actions {
+        display: flex;
+        justify-content: center;
+
+        margin-top: 35px;
+    }
+
+
+    .travel-plan-again {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        padding: 11px 18px;
+
+        border: 1px solid #2563eb;
+        border-radius: 8px;
+
+        background: #ffffff;
+        color: #2563eb;
+
+        text-decoration: none;
+
+        font-size: 13px;
+        font-weight: 700;
+
+        transition:
+            background 0.2s ease,
+            color 0.2s ease,
+            transform 0.2s ease;
+    }
+
+
+    .travel-plan-again:hover {
+        background: #2563eb;
+        color: #ffffff;
+        transform: translateY(-1px);
+    }
+
+
+    /* =====================================================
+       RESPONSIVE
+       ===================================================== */
+
+    @media (max-width: 900px) {
+
+        .travel-summary-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+
+        .travel-day-card {
+            grid-template-columns: 80px minmax(0, 1fr);
+        }
+
+
+        .travel-day-summary {
+            grid-column: 2;
+
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+
+            border-left: none;
+            border-top: 1px solid #e8edf3;
+        }
+
+    }
+
+
+    @media (max-width: 700px) {
+
+        .travel-result-page {
+            padding: 35px 12px 60px;
+        }
+
+
+        .travel-result-header h1 {
+            font-size: 38px;
+        }
+
+
+        .travel-summary-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+
+        .travel-cost-banner {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+
+        .travel-estimated-cost {
+            font-size: 29px;
+        }
+
+
+        .travel-day-card {
+            grid-template-columns: 1fr;
+        }
+
+
+        .travel-day-number {
+            justify-content: flex-start;
+
+            padding: 18px 20px;
+
+            border-right: none;
+            border-bottom: 1px solid #e8edf3;
+        }
+
+
+        .travel-day-number strong {
+            display: inline;
+            margin-left: 5px;
+            font-size: 24px;
+        }
+
+
+        .travel-day-activities {
+            grid-template-columns: 1fr;
+        }
+
+
+        .travel-activity + .travel-activity {
+            border-left: none;
+            border-top: 1px solid #e8edf3;
+        }
+
+
+        .travel-day-summary {
+            grid-column: auto;
+
+            border-top: 1px solid #e8edf3;
+        }
+
+    }
+
+
+    @media (max-width: 480px) {
+
+        .travel-summary-grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 9px;
+        }
+
+
+        .travel-summary-card {
+            padding: 18px 10px;
+        }
+
+
+        .travel-summary-card h3 {
+            font-size: 18px;
+        }
+
+
+        .travel-summary-card p {
+            font-size: 11px;
+        }
+
+
+        .travel-itinerary-heading h2 {
+            font-size: 28px;
+        }
+
+
+        .travel-activity {
+            padding: 21px 18px 21px 20px;
+        }
+
+    }
+
+</style>
+
+
+<div class="travel-result-page">
+
+    <div class="travel-result-container">
+
+
+        <!-- =================================================
+             HEADER
+        ================================================== -->
+
+        <header class="travel-result-header">
+
+            <p class="small-title">
+                YOUR PERSONALIZED TRIP
+            </p>
+
+            <h1>
+                {{ days }} Days in {{ destination }}
+            </h1>
+
+            <p>
+                {{ description }}
+            </p>
+
+        </header>
+
+
+        <!-- =================================================
+             TRIP SUMMARY
+        ================================================== -->
+
+        <div class="travel-summary-grid">
+
+
+            <div class="travel-summary-card">
+
+                <span class="summary-icon">
+                    📅
+                </span>
+
+                <h3>
+                    {{ days }}
+                </h3>
+
+                <p>
+                    Days
+                </p>
+
+            </div>
+
+
+            <div class="travel-summary-card">
+
+                <span class="summary-icon">
+                    👥
+                </span>
+
+                <h3>
+                    {{ travelers }}
+                </h3>
+
+                <p>
+                    Travelers
+                </p>
+
+            </div>
+
+
+            <div class="travel-summary-card">
+
+                <span class="summary-icon">
+                    💰
+                </span>
+
+                <h3>
+                    ₹{{ "{:,.0f}".format(budget) }}
+                </h3>
+
+                <p>
+                    Your Budget
+                </p>
+
+            </div>
+
+
+            <div class="travel-summary-card">
+
+                <span class="summary-icon">
+                    ✈️
+                </span>
+
+                <h3>
+                    {{ travel_style }}
+                </h3>
+
+                <p>
+                    Travel Style
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             ESTIMATED COST
+        ================================================== -->
+
+        <div class="travel-cost-banner">
+
+            <div>
+
+                <h2>
+                    Estimated Trip Cost
+                </h2>
+
+                <p>
+                    Based on your travelers, duration and travel style
+                </p>
+
+            </div>
+
+
+            <div class="travel-estimated-cost">
+
+                ₹{{ "{:,.0f}".format(estimated_cost) }}
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             COST BREAKDOWN
+        ================================================== -->
+
+        <div class="travel-cost-breakdown">
+
+            <h2>
+                Cost Breakdown
+            </h2>
+
+
+            <div class="travel-cost-row">
+
+                <span>
+                    🏨 Accommodation
+                </span>
+
+                <strong>
+                    ₹{{ "{:,.0f}".format(
+                        cost_breakdown.accommodation
+                    ) }}
+                </strong>
+
+            </div>
+
+
+            <div class="travel-cost-row">
+
+                <span>
+                    🍛 Food
+                </span>
+
+                <strong>
+                    ₹{{ "{:,.0f}".format(
+                        cost_breakdown.food
+                    ) }}
+                </strong>
+
+            </div>
+
+
+            <div class="travel-cost-row">
+
+                <span>
+                    🚗 Transportation
+                </span>
+
+                <strong>
+                    ₹{{ "{:,.0f}".format(
+                        cost_breakdown.transport
+                    ) }}
+                </strong>
+
+            </div>
+
+
+            <div class="travel-cost-row">
+
+                <span>
+                    🎟️ Activities
+                </span>
+
+                <strong>
+                    ₹{{ "{:,.0f}".format(
+                        cost_breakdown.activities
+                    ) }}
+                </strong>
+
+            </div>
+
+
+            <div class="travel-cost-row total">
+
+                <span>
+                    Total Estimated Cost
+                </span>
+
+                <strong>
+                    ₹{{ "{:,.0f}".format(
+                        cost_breakdown.total
+                    ) }}
+                </strong>
+
+            </div>
+
+
+            <p class="travel-room-info">
+
+                Estimated rooms:
+                {{ cost_breakdown.rooms }}
+
+                for
+                {{ travelers }}
+                travelers.
+
+            </p>
+
+        </div>
+
+
+        <!-- =================================================
+             BUDGET STATUS
+        ================================================== -->
+
+        {% if budget_status %}
+
+            <div class="travel-budget-success">
+
+                ✓ Your estimated trip cost is within your budget.
+
+            </div>
+
+        {% else %}
+
+            <div class="travel-budget-warning">
+
+                ⚠ Your estimated trip cost is higher than your budget.
+                Consider increasing your budget or choosing a more
+                budget-friendly plan.
+
+            </div>
+
+        {% endif %}
+
+
+        <!-- =================================================
+             INTERESTS
+        ================================================== -->
+
+        {% if interests %}
+
+            <section class="travel-interests">
+
+                <h2>
+                    Your Interests
+                </h2>
+
+
+                <div class="travel-interest-tags">
+
+                    {% for interest in interests %}
+
+                        <span class="travel-interest-tag">
+
+                            {{ interest }}
+
+                        </span>
+
+                    {% endfor %}
+
+                </div>
+
+            </section>
+
+        {% endif %}
+
+
+        <!-- =================================================
+             ITINERARY
+        ================================================== -->
+
+        <section class="travel-itinerary">
+
+
+            <div class="travel-itinerary-heading">
+
+                <p class="small-title">
+                    DAY BY DAY
+                </p>
+
+                <h2>
+                    Your Itinerary
+                </h2>
+
+                <p>
+                    Activities are selected according to your interests,
+                    budget, travel style and available time.
+                </p>
+
+            </div>
+
+
+            <!-- =================================================
+                 DAYS
+            ================================================== -->
+
+            {% for day in itinerary %}
+
+                <article class="travel-day-card">
+
+
+                    <!-- =========================================
+                         DAY NUMBER
+                    ========================================== -->
+
+                    <div class="travel-day-number">
+
+                        <div>
+
+                            <span>
+                                Day
+                            </span>
+
+                            <strong>
+                                {{ day.day }}
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =========================================
+                         ACTIVITIES
+                    ========================================== -->
+
+                    <div class="travel-day-activities">
+
+
+                        {% for item in day.activities %}
+
+                            {% set activity = item.activity %}
+
+
+                            <div class="travel-activity">
+
+
+                                <!-- =================================
+                                     TIME
+                                ================================== -->
+
+                                <div class="
+                                    travel-activity-time
+                                    {% if item.slot == 'Morning' %}
+                                        morning
+                                    {% elif item.slot == 'Afternoon' %}
+                                        afternoon
+                                    {% elif item.slot == 'Evening' %}
+                                        evening
+                                    {% endif %}
+                                ">
+
+                                    {% if item.slot == "Morning" %}
+
+                                        🌅 Morning
+
+                                    {% elif item.slot == "Afternoon" %}
+
+                                        ☀️ Afternoon
+
+                                    {% elif item.slot == "Evening" %}
+
+                                        🌆 Evening
+
+                                    {% else %}
+
+                                        🕐 Anytime
+
+                                    {% endif %}
+
+                                </div>
+
+
+                                <!-- =================================
+                                     ACTIVITY NAME
+                                ================================== -->
+
+                                <h3>
+                                    {{ activity.name }}
+                                </h3>
+
+
+                                <!-- =================================
+                                     META
+                                ================================== -->
+
+                                <div class="travel-activity-meta">
+
+
+                                    {% if activity.duration_hours %}
+
+                                        <span>
+                                            ⏱️
+                                            {{ activity.duration_hours }}
+                                            hrs
+                                        </span>
+
+                                    {% endif %}
+
+
+                                    {% if activity.estimated_cost is defined %}
+
+                                        <span>
+                                            💰
+                                            ₹{{ "{:,.0f}".format(
+                                                activity.estimated_cost
+                                            ) }}
+                                            / person
+                                        </span>
+
+                                    {% endif %}
+
+
+                                    {% if activity.category %}
+
+                                        <span>
+                                            🏷️
+                                            {{ activity.category }}
+                                        </span>
+
+                                    {% endif %}
+
+                                </div>
+
+
+                                <!-- =================================
+                                     TRAVEL INFORMATION
+                                ================================== -->
+
+                                {% if item.distance_from_previous is not none %}
+
+                                    <div class="travel-route-info">
+
+                                        <span class="travel-distance">
+
+                                            📍
+                                            {{ "%.1f"|format(
+                                                item.distance_from_previous
+                                            ) }}
+                                            km from previous stop
+
+                                        </span>
+
+
+                                        {% if item.travel_time_from_previous is not none %}
+
+                                            <span class="travel-time">
+
+                                                🚗
+                                                ~{{ item.travel_time_from_previous }}
+                                                min travel
+
+                                            </span>
+
+                                        {% endif %}
+
+                                    </div>
+
+                                {% endif %}
+
+
+                                <!-- =================================
+                                     DESCRIPTION
+                                ================================== -->
+
+                                {% if activity.description %}
+
+                                    <p class="travel-activity-description">
+
+                                        {{ activity.description }}
+
+                                    </p>
+
+                                {% endif %}
+
+
+                            </div>
+
+
+                        {% endfor %}
+
+                    </div>
+
+
+                    <!-- =========================================
+                         DAY SUMMARY
+                    ========================================== -->
+
+                    <div class="travel-day-summary">
+
+
+                        <div class="summary-line">
+
+                            ⏱️
+
+                            <span>
+
+                                <span class="summary-value">
+                                    {{ day.total_hours }}
+                                </span>
+
+                                hours of activities
+
+                            </span>
+
+                        </div>
+
+
+                        {% if day.travel_minutes %}
+
+                            <div class="summary-line">
+
+                                🚗
+
+                                <span>
+
+                                    <span class="summary-value">
+                                        {{ day.travel_minutes }}
+                                    </span>
+
+                                    min travel
+
+                                </span>
+
+                            </div>
+
+                        {% endif %}
+
+
+                        <span class="cost-pill">
+
+                            ₹{{ "{:,.0f}".format(
+                                day.activity_cost
+                            ) }}
+
+                            / person
+
+                        </span>
+
+
+                    </div>
+
+
+                </article>
+
+            {% endfor %}
+
+
+        </section>
+
+
+        <!-- =================================================
+             ACTION
+        ================================================== -->
+
+        <div class="travel-result-actions">
+
+            <a
+                href="{{ url_for('planner') }}"
+                class="travel-plan-again"
+            >
+
+                ✈️
+                Plan Another Trip
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+{% endblock %}
